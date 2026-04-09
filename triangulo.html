@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triangulo</title>
+
+
+    <style>
+        /* clip-path é uma função que corta a div de acordo com porcentagem x e y de cada ladinho, tem um site de um cara divino que configurou pra vc fazer no mouse e ele te da as % (graz a deus)*/
+        .triangulo {
+
+            width: 200px;
+            /*tamanho da div*/
+            height: 200px;
+            /*.largura da div.*/
+            background-image: url(image.png);
+            /*coloca o fundo da div como uma imagem*/
+            background-size: cover;
+            /*coloca o fundo para prencher a div e não ficar cortado a imagem em si*/
+            /*corzinha de dentro do "triangulo"(caixa)*/
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+            /*triangulo do clippy*/
+            /*pegado do clippy as %*/
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="triangulo">
+    </div>
+
+</body>
+
+
+
+</html>
